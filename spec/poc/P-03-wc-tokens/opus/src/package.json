@@ -7,7 +7,7 @@
     "build": "esbuild index.ts --bundle --format=esm --target=es2022 --outfile=../dist/index.js"
   },
   "devDependencies": {
-    "esbuild": "^0.25.0",
+    "esbuild": "^0.28.1",
     "typescript": "^5.6.0"
   },
   "dependencies": {
