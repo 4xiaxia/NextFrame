@@ -9,7 +9,7 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.44.0",
-    "esbuild": "^0.20.0",
+    "esbuild": "^0.28.1",
     "typescript": "^5.4.0"
   }
 }
